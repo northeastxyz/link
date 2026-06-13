@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menuju Link Tujuan...</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; background: #f4f4f9; }
+        .container { max-width: 600px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .btn { display: none; background: #007bff; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 20px; }
+        .btn:hover { background: #0056b3; }
+        .timer { font-size: 20px; font-weight: bold; color: #333; }
+        .ads-space { margin: 20px 0; min-height: 100px; background: #eee; line-height: 100px; color: #aaa; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Safelink Generator</h2>
+    <p>Silakan tunggu sebentar, link kamu sedang disiapkan...</p>
+    
+    <!-- TEMPAT PASANG IKLAN ATAS -->
+    <div class="ads-space">
+        <!-- TEMPEL SCRIPT IKLAN ADSTERRA/MONETAG KAMU DI SINI -->
+        [Iklan Banner Atas]
+    </div>
+
+    <!-- Timer Countdown -->
+    <div class="timer" id="countdown">Menghitung mundur: 5 detik</div>
+    
+    <!-- Tombol Keluar -->
+    <a href="#" id="redirect-btn" class="btn">Klik di Sini untuk Menuju Link</a>
+
+    <!-- TEMPAT PASANG IKLAN BAWAH -->
+    <div class="ads-space">
+        <!-- TEMPEL SCRIPT IKLAN ADSTERRA/MONETAG KAMU DI SINI BANYAKAN JUGA BOLEH -->
+        [Iklan Banner Bawah]
+    </div>
+</div>
+
+<script>
+    // Mengambil parameter URL asli (misal: ?url=https://google.com)
+    const urlParams = new URLSearchParams(window.location.search);
+    const targetUrl = urlParams.get('url');
+
+    if (!targetUrl) {
+        document.getElementById('countdown').innerText = "Link tidak valid atau kosong.";
+    } else {
+        let timeLeft = 5; // Durasi tunggu dalam detik
+        const timerElement = document.getElementById('countdown');
+        const btnElement = document.getElementById('redirect-btn');
+
+        const downloadTimer = setInterval(function(){
+            timeLeft--;
+            timerElement.innerText = "Menghitung mundur: " + timeLeft + " detik";
+            if(timeLeft <= 0){
+                clearInterval(downloadTimer);
+                timerElement.style.display = "none";
+                btnElement.href = decodeURIComponent(targetUrl);
+                btnElement.style.display = "inline-block";
+            }
+        }, 1000);
+    }
+</script>
+
+</body>
+</html>
