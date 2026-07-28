@@ -27,14 +27,38 @@ http://202.169.224.202:8800/udp/239.4.1.3:1234
 #EXTINF:-1 tvg-id="CNBC_Indonesia" group-title="Berita",CNBC Indonesia
 http://202.169.224.202:8800/udp/239.4.1.4:1234
 
-#EXTINF:-1 tvg-id="BWFC1" group-title="Olahraga",BWF C1
-https://live.metshop.top/huya/30805928
+#EXTINF:-1 tvg-id="ChampionsTV1" group-title="Olahraga",Champions TV 1
+http://202.169.224.6:8800/udp/239.9.1.9:1234
 
-#EXTINF:-1 tvg-id="BWFC2" group-title="Olahraga",BWF C2
-https://live.metshop.top/huya/30805929
+#EXTINF:-1 tvg-id="ChampionsTV2" group-title="Olahraga",Champions TV 2
+http://202.169.224.6:8800/udp/239.9.1.10:1234
 
-#EXTINF:-1 tvg-id="BWFC3" group-title="Olahraga",BWF C3
-https://live.metshop.top/huya/30805930
+#EXTINF:-1 tvg-id="ChampionsTV3" group-title="Olahraga",Champions TV 3
+http://202.169.224.6:8800/udp/239.9.1.11:1234
+
+#EXTINF:-1 tvg-id="TaipeiC1" group-title="Olahraga",Taipei Open C1
+#EXTVLCOPT:http-referrer=https://twitch.tv/
+#EXTVLCOPT:http-origin=https://twitch.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.1 Mobile/15E148 Safari/605.1.15
+https://euc13.playlist.ttvnw.net/v1/playlist/CtgElFrjZ_lmDu5vNorbYix2XSArQ536D86RtKO_TdpGtz79WpuXCDhmHFa2ko0fw6SJUG9HmwbsjSsi4fuCnchk9OTUsVVYnGOvbPDDGrSTJl0V1A65utUy5WfPuou1r-CPQuFCKAJwcwuq8ef_4Q4u2QHF3P-VBK8aaPEHNEMIZ8dYRUgJ1QTLBYVPeZafjAZ60usztNM-t5IpriZQ0KPlkYcx16_uFYWIhTznPfxuFc4mmLthSAyWtceaTt7RtmxzATbyR7PLUjqfHVfNvPwMwb9Fa8b5XHYA-XvRWG6PZbCEe6RLdIz7BcaZXjRvue0mLcBKwvtYRqzZPEe3FW8m_jYCrDfhYaCMBJf_YoSzd7G8MTHWcW3yf1YBFmKtvn3ODX-4pRVRP2ZcjGMcXcsb19JKWyP_Tpz5LG6-KsxFk2psSf6TqCqdQ88p2oXqybyR8MckvcQSvHWB0KG5r-psvLyTUHsj2uILyytWLXOVJLFxwIzXWfcLShWG3ZQOPlDPQ2NUIVhvAX1z78YSHkIAvIm7UJBr21Du0a4iNSQulMq7LWrNGrQvturpypLNX49e3XZnCUr-LrUuYZndsqE9URzEpaTPkb8FYuUj8RdLpGl4TokNURHjaknILS3tqQSH4E07mNTu-Syn7Ns3nz8peQLeIgnHFoVIkKdy6K-lW3IN3aOmnih6DDZ11521gLPuL7crW6gGr62zDLAN4HoKCST--I4-rLryCtZmGd7Euk0QdIFFmzA1TtObux-VIjpgUVuDd-CMsMudE0nf_2C-YSP9n1IJTJDEGgwPjtIyiNLjXlibjS4gASoJZXUtd2VzdC0yMNsP.m3u8
+
+#EXTINF:-1 tvg-id="TaipeiC2" group-title="Olahraga",Taipei Open C2
+#EXTVLCOPT:http-referrer=https://twitch.tv/
+#EXTVLCOPT:http-origin=https://twitch.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://aps13.playlist.ttvnw.net/v1/playlist/CtkEaJ1uRfbjYfJvUEndYkhp5o9L22OPmgMcZaBqdSkYE5Ia7BNbh6kHbeT3ZeuKulLJ-bkuvSeUhfiFUhTGTiA5XYTjLkAWQYHjOGZycqmbUPbzWeLZdORbxNAwnt9tgm5Hh66-Lo_AUyC71uvnHEbKJQvZ5cszgR3_gYtpLsKRI4KzINnq7uf8e7UfEBqubzDmxSaq_brzBrBK-hOP-nmjQ-QEBTcFJGssITzwhvkSxkDd01DjhfNP2s2h9iGvLw6OozMSu_G_XQR_y4PdOSuvGi7IA1o-LqnKT5e_HQ1CvmcJzC2dYNi6lON9yfFnjMiyU3H0EdxIste3xS1CtEFlUC8Hp7oymco1GhLwgXngLWxYZqZyVvaj100enFi7ff9DvReuaACA6JzRUcAAzv04gOt0iK8InLY25vS-1Pzs-CbZNgeY8_aAjcNTcsgauLfGl9iNBvmonY-qusklVpThjEzBjLcQXoJ6tPhmiUCOWiwahLxghtxSY7xxHVjV6KHnPVYHegw5RSeSx-wSW_bFhqtob00Cmmysw3LG5ouzIXPa3dgdjOSrFCoDC3rhvu4jMVUh9mSjVIC2Yn59LHwfoGzPZoj3uMASz7igY-KQR39cZZ8WkgEyjggHyfpduxZt0SUwo7-azaJhwjBael_oyMwUuSz7kOqRAREVfmspHaOSoDFyDbMrDaO9xSNey7q1TgQer4x-R2_KWZTkRSsKtajMYdDscAmnAZQ19E9zttoiRpdvsrK7uGM9fga_X2r8qZRq4H_u7vbkWd7xG4CEJqZv2-WAUc_ZOxoMpciu84wF4N4_68XHIAEqCXVzLXdlc3QtMjDaDw.m3u8
+
+#EXTINF:-1 tvg-id="TaipeiC3" group-title="Olahraga",Taipei Open C3
+#EXTVLCOPT:http-referrer=https://twitch.tv/
+#EXTVLCOPT:http-origin=https://twitch.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://aps13.playlist.ttvnw.net/v1/playlist/CtoER3JauIcqfaSYkRWhe2blScFv2hHcono1NZJcli2hd_PrXSg_1wtke3VGUre30VLeM1v7NSOFNcIEAU1Eq2sOmE8TOF9nLOVhVu30ZyAEHNk4JGncuAGakf-S5OOjSqJHTZqHNwIo0yn2AljX8LFV9fBwMaR67YnQf5YAQkDSeTXSYaQwJTp6LjMjC8ZYHsBR9IEYsboZcwGVIo6AspFeThUkKyx7B_ImHg-7m8Sw-LGzmI6uH9-dhyhepCa5xyHFcXK_kUaQacBSAHv6GLmg8G05LU-CVPIt9CNJjetBLoC_y05h22n4h_LTlDcW_A5pi7rXIlTRgzPMvjefBsfvIVdblpn8NDLLAe6WFJ0-7BHNub3-fXfglVcBy7X1Yw-0LvMUsVTXy2ER26VvPk8vnyX3GHkyfBTxTHDZZYgo1qgT2dA2wIbSnKbltERfpwKQVk0USr4Qe3jtf8uBnlVJjr81wwIzxfUSLigZBkkqeByUov4Xr0s52xCYQeYxrPOArIvnFc0AFufDLrX-1b4k1lgnCJxJHLXzQFVDpehFxB-gKcGejitx2plRwkz6teQh-Qy12THr3vtysk_x45fa7X9hjfbx9hg_BFEJ2VTOU1PrBJiggvlJeHdHY0e7NoZlUzfs4PTRoVfYUNCxsiAfOFIHzSFZVlDSH-lMpRi1qO4q8YZPriOAjTVGlzPXoqo87_Z11XUNTmOcyTZjLt9verzC8dAKTe9A28tKYiOCN4HzwLpef23fovIdFPwam1CQ5McHzEzZ6ks-xsHlP29BnDShJSW56YPhb3EaDNNsPIWMxxDmjPWAXCABKgl1cy13ZXN0LTIw2g8.m3u8
+
+#EXTINF:-1 tvg-id="TaipeiC4" group-title="Olahraga",Taipei Open C4
+#EXTVLCOPT:http-referrer=https://twitch.tv/
+#EXTVLCOPT:http-origin=https://twitch.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://aps13.playlist.ttvnw.net/v1/playlist/CtoEFxeIG9Q3MKOvSP4ABuh_K03f3LR0XLIwP7mrZVT9EleDJr-H2GPEzNF99LU949dNFSqfN_UZufBYCWfAPN9RUnBJphjC2xjUBRrLPYohEyM6XwgYOuWBdolPm7Cs-4v9WfMXwwg6EnstUDawFwNAkkeBqI3966geG1frimw-LwNRNy3SxcxbsmS--sFVF2PURHl0z5mLKpVhJKDhhKpbNcBVCycRRHvDimMHhoM3d9lX6fkKnwZyhpaEfDN37vYs8CYkqZSHxCqywIOhnP3PoCQK9Y1N5PT5jHB6yXGPs1TFZuUn6Jm8P1D8loBJ1hjzwTH7ZgDBD4D7qaBAO8kqkOh2alvNB2E76azNxx7q4jDi40uwK6as_JxKBRAlwEET1JbDpUyUmxcyKmHhD8XCu8XrTZaZInPwXa-H1Nb4LtCIafRYtDJv-FIQIQ49JtA0y_x1OELDz53QI3a9-ZbNzHWoUM92f_951RQzoowcWJHhBNMdAqHZ9_7HaQyahQ0Gx7M1GrLAcbsUF_YH0zp0fcWxjsmrugbwkwKxGbRkRXFoqkFEbJiY9mRwP281rTRmAbUo6xio4kC0fMiKVs4yfLQ73sO9PUdenSbUujaueltvUnqnZADY5aYI1F2Z-Y3RiJQq4tcfe4SpLTIP5br2ziVK3Sji5cYTardlinicBJCHwpWaiksyCGlVA0e54HynYkykq-UgM14L64DkFIcTndjyxiUga9dQ4OUV_OsuJyH0nVCww8fWUf2u3ArVwJykT_AxoleCznytYueGV2J1I-hQwqCGbG40kasaDD3d5MTItSAfDKIjkyABKgl1cy13ZXN0LTIw2g8.m3u8https://live.metshop.top/huya/30805930
 
 #EXTINF:-1 tvg-id="BWFC4" group-title="Olahraga",BWF C4
 https://live.metshop.top/huya/30805931
